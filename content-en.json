@@ -318,13 +318,13 @@
       },
       {
         "type": "Trail",
-        "month": "",
-        "days": "",
+        "month": "November 2027",
+        "days": "12 – 14 November",
         "endDate": "2027-11-14",
         "weekdays": "Friday to Sunday",
         "price": "€595 pp",
         "status": "Places available",
-        "formLabel": ""
+        "formLabel": "trail weekend — 12, 13, 14 November 2027 · €595"
       }
     ],
     "cta": "Request this date",
