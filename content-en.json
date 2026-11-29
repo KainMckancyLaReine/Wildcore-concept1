@@ -288,13 +288,13 @@
     "editions": [
       {
         "type": "Trail run",
-        "month": "Maart 2027",
-        "days": "05 – 07 Maart",
+        "month": "March 2027",
+        "days": "05 – 07 March",
         "endDate": "2027-03-07",
         "weekdays": "Friday to Sunday",
         "price": "€595 pp",
         "status": "Places available",
-        "formLabel": "Trail running weekend — 05, 06, 07 Maart 2027 · €595"
+        "formLabel": "Trail running weekend — 05, 06, 07 March 2027 · €595"
       },
       {
         "type": "Trail run",
