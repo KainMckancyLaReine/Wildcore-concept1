@@ -308,13 +308,13 @@
       },
       {
         "type": "Trailrun",
-        "month": "Maart 2027",
-        "days": "12 – 14 maart",
-        "endDate": "2027-03-14",
+        "month": "Oktober 2027",
+        "days": "15 – 17 oktober",
+        "endDate": "2027-10-17",
         "weekdays": "vrijdag t/m zondag",
         "price": "€595 p.p.",
         "status": "Plekken beschikbaar",
-        "formLabel": "Trailrunweekend — 12, 13, 14 maart 2027 · €595"
+        "formLabel": "Trailrunweekend — 15, 16, 17 oktober 2027 · €595"
       },
       {
         "type": "Trailrun",
